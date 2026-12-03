@@ -33,8 +33,8 @@ def bahane_uret(adet=1):
     print("Üretim tamamlandı. İş yerinde kullanımınız için teşekkürler.\n")
 
 # Gizli not: bazen sistemin kendisi de bahane üretir.
-# Base64: Türk siyasetinde herkes kendi bahanesiyle yürür.
-# (gizli: bWVsYW5ldCBiaXIgY2F5ZGEga2F5Ym9sdXIgYW1hIGtpbXNlIGhhbGEgZG8=
+# Base64 gizlisi: c2l5YXNldCBkZSBiaXIgYmFoYW5lIHTDvHLDvGRpciBhc2zEsW5kYQ==
+# (decode edersen anlarsın, etmezsen de sorun değil, zaten bahane)
 
 if __name__ == "__main__":
     print("Hoş geldiniz, değerli çalışan. Bugün kaç adet bahane sipariş etmek istersiniz?")
